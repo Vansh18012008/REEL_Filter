@@ -1,0 +1,29 @@
+.filter-label-container {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--shadow-md);
+  z-index: 20;
+  pointer-events: none;
+  transition: all var(--transition-fast);
+}
+
+.filter-label-container.pulse {
+  transform: scale(1.1);
+  background: rgba(99, 102, 241, 0.4);
+  border-color: var(--accent-primary);
+  box-shadow: var(--shadow-glow);
+}
+
+.filter-label-text {
+  color: var(--text-primary);
+  font-weight: 600;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
